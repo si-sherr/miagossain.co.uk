@@ -14,7 +14,8 @@
     }
 
     .showcase-img {
-        object-fit: cover; /* use 'cover' to ensure the image fills the content box, but it may crop parts of the original image */
+        object-fit: contain;
+        /* use 'cover' to ensure the image fills the content box, but it may crop parts of the original image */
         // object-fit: contain; /* use 'contain' to ensure intrinsic image size is used to prevent image cropping but causes letterboxing" */
         max-width: 100%;
         height: 90vh;
@@ -48,6 +49,7 @@
     .image-description {
         .credit {
             text-decoration: underline;
+
             &:hover {
                 text-decoration: none;
             }
