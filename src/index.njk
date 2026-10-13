@@ -1,21 +1,15 @@
 ---
+title: Mia Gossain - About
+meta_desc: A page about Mia Gossain's experience in food
 eleventyNavigation:
-  key: Home
+  key: About
   order: 0
-heading: Photo Gallery
-description: A collection of recent images. Stock photos currently provided from Pexels. Add or remove images from the grid and customize your own image gallery!
+heading: About
 layout: main.njk
-title: Eleventy Photo Gallery Template
-meta_desc: A photo gallery template with stock photos provided from Pexels. Add or remove images from the grid and customize your own image gallery!
-url: https://eleventy-gallery.netlify.app
-img: /images/terrace-window.jpg
-alt: Terrace outside shop window with green plants and pink tree on night street
-cardType: summary_large_image
 ---
 
-<div class="page-banner">
+<div class="about-me-content">
   <h1>{{ heading }}</h1>
-  <p>{{ description }}</p>
+  <p>Hi, I'm {{ site.author.firstName }} {{ site.author.lastName}}. I'm a novice photography and designer. This website acts as a compendium of images I've taken over the years.</p>
+  <p>This is mock text, write whatever you'd like for the about me page. Maybe add a picture or some of your recent work!</p>
 </div>
-
-{% include "partials/home-gallery.njk" %}
