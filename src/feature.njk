@@ -47,7 +47,8 @@ permalink: "/gallery/{{ image.title | slug }}/"
                     %}
                     <div class="image-description">
                         <h1 class="h2">{{ image.title }}</h1>
-                        <p>{{ image.credit }} on <a class="credit" href="{{ image.linkToAuthor }}">Pexels</a></p>
+                        <p>{{ image.date }}</p>
+                        <p>{{ image.credit }}</p>
                     </div>
                     <div class="prev-next">
                         {% if pagination.href.previous %}
