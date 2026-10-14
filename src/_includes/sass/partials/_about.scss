@@ -1,8 +1,8 @@
 @use "../vars/" as *;
 
 .about-page {
-    min-height: 100vh; 
-    display: flex; 
+    min-height: 100vh;
+    display: flex;
     flex-direction: column;
 }
 
@@ -42,7 +42,8 @@
         }
     }
 
-    input, textarea {
+    input,
+    textarea {
         margin: .2rem 0;
         border: 1px solid lightgray;
         padding: .5rem;
@@ -62,8 +63,7 @@
 
     button {
         margin-bottom: 36px;
-        background: rgb(27, 110, 226);
-        background: rgb(26, 107, 221);
+        background: $btn-background;
         padding: 11px 1.35rem;
         border-radius: 3px;
         font-family: $system-font;
@@ -72,12 +72,12 @@
         margin-top: 1.35rem;
         max-width: fit-content;
         max-width: -moz-fit-content;
-    
-            &:hover {
-                border: none;
-                cursor: pointer;
-                background: rgb(23, 100, 209);
-            }
-        
+
+        &:hover {
+            border: none;
+            cursor: pointer;
+            background: $btn-background-hover;
+        }
+
     }
 }

@@ -1,3 +1,5 @@
+@use "../vars/" as *;
+
 .featured-img {
     display: flex;
     flex-direction: column;
@@ -32,16 +34,15 @@
 
         a {
             padding: 7px 10px;
-            border: 1px solid lightgray;
             border-radius: 3px;
             text-decoration: none;
             background: inherit;
             font-size: 1em;
-            color: #333;
-            background: rgb(242, 242, 242);
+            color: #fff;
+            background: $btn-background;
 
             &:hover {
-                background: rgb(237, 237, 237);
+                background: $btn-background-hover
             }
         }
     }

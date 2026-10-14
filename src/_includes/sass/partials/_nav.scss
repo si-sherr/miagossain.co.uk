@@ -1,3 +1,5 @@
+@use "../vars/" as *;
+
 header {
     .nav-main {
         margin: 1rem auto 0 auto;
@@ -9,7 +11,7 @@ header {
 
         a {
             &:hover {
-                background: rgb(233, 233, 233);
+                background: $page-background-hover;
                 text-decoration: none;
             }
         }
@@ -27,11 +29,10 @@ header {
             li {
                 margin: 0 1rem;
             }
-            
+
             a {
                 &:hover {
-                    background: rgb(233, 233, 233);
-                    background: rgb(237, 237, 237);
+                    background: $page-background-hover;
                     text-decoration: none;
                 }
             }
@@ -72,6 +73,7 @@ header {
             p {
                 color: #333;
             }
+
             &:first-child {
                 margin-right: 2rem;
             }
@@ -86,20 +88,21 @@ header {
         }
 
         .hire-me {
-            border: 1px solid #111;
             margin-top: 3px;
             padding: .5rem 1rem;
             text-decoration: none;
             height: fit-content;
             height: -moz-fit-content;
             border-radius: 3px;
-            background: #1e262b;
+            background: $btn-background;
             color: #fff;
             font-weight: 400;
             white-space: nowrap;
 
             &:hover {
-                background: #1a1f24;
+                border: none;
+                cursor: pointer;
+                background: $btn-background-hover;
             }
         }
     }
