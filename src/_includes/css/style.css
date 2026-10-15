@@ -463,21 +463,6 @@ main .gallery-header {
   font-size: 2rem;
 }
 
-.skip-link {
-  position: fixed;
-  top: 0;
-  left: 0;
-  transform: translateY(-10rem);
-  transition: transform 0.3s ease-in-out;
-  padding: 0.5rem;
-  background: rgb(255, 255, 255);
-  color: #222;
-  z-index: 999;
-}
-.skip-link:focus {
-  transform: translateY(0);
-}
-
 h1,
 h2,
 h3,
