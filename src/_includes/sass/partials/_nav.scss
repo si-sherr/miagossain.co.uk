@@ -41,7 +41,7 @@ header {
                 color: #212121;
                 padding: .8rem .75rem;
                 margin: 0 .4rem;
-                font-size: 1rem;
+                font-size: 1.2rem;
                 text-decoration: none;
                 display: block;
 
@@ -101,6 +101,13 @@ header {
                 cursor: pointer;
                 background: $btn-background-hover;
             }
+        }
+
+        img {
+            object-fit: contain;
+            max-height: 7.5rem;
+            width: 100vw;
+
         }
     }
 }

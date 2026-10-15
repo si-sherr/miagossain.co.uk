@@ -32,7 +32,7 @@ header .nav-main .nav-list .link {
   color: #212121;
   padding: 0.8rem 0.75rem;
   margin: 0 0.4rem;
-  font-size: 1rem;
+  font-size: 1.2rem;
   text-decoration: none;
   display: block;
 }
@@ -81,6 +81,11 @@ header .intro .hire-me:hover {
   border: none;
   cursor: pointer;
   background: #b0c400;
+}
+header .intro img {
+  object-fit: contain;
+  max-height: 7.5rem;
+  width: 100vw;
 }
 
 .main-gallery {
