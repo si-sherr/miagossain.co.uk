@@ -30,6 +30,12 @@
     padding-right: 1.5rem;
 }
 
+.about-photo {
+    max-height: 75vh;
+    object-fit: contain;
+    padding: 1rem;
+}
+
 .contact-form {
     display: flex;
     display: -webkit-flex;
