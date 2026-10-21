@@ -1,7 +1,6 @@
 {
-  "name": "eleventy-photo-gallery",
-  "version": "1.3.2",
-  "description": "A photo gallery starter kit built with the static site generator Eleventy",
+  "name": "miagossain.co.uk",
+  "description": "Mia Gossain's portfolio website",
   "main": ".eleventy.js",
   "scripts": {
     "build": "npm-run-all build:*",
@@ -13,24 +12,6 @@
     "watch:sass": "sass --watch src/_includes/sass:src/_includes/css",
     "debug": "DEBUG=* @11ty/eleventy"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/tannerdolby/eleventy-photo-gallery.git"
-  },
-  "bugs": {
-    "url": "https://github.com/tannerdolby/eleventy-photo-gallery/issues"
-  },
-  "author": {
-    "name": "Tanner Dolby",
-    "url": "https://github.com/tannerdolby"
-  },
-  "keywords": [
-    "Photo Gallery",
-    "Photo Gallery Template",
-    "Eleventy",
-    "11ty"
-  ],
-  "homepage": "https://github.com/tannerdolby/eleventy-photo-gallery#readme",
   "license": "MIT",
   "dependencies": {
     "@11ty/eleventy": "^3.1.2",
