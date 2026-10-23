@@ -122,6 +122,7 @@ header .intro img {
 }
 .gallery-item .image-block .block-details {
   margin: 1rem 0 0;
+  font-style: italic;
 }
 .gallery-item .image-block .block-details p {
   margin-bottom: 0;
@@ -254,8 +255,8 @@ header .intro img {
 
 .about-photo {
   max-height: 75vh;
+  margin-bottom: 24px;
   object-fit: contain;
-  padding: 1rem;
 }
 
 .contact-form {
