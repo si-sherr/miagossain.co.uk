@@ -6,8 +6,18 @@
         "about": "Professional/Freelance Chef"
     },
     "socials": {
-        "instagram": "https://www.instagram.com/miagossain",
-        "substack": "https://www.substack.com/@iwanttoeateverything"
+        "instagram": {
+            "label": "@miagossain",
+            "link": "https://www.instagram.com/miagossain"
+        },
+        "substack": {
+            "label": "iwanttoeateverything",
+            "link": "https://www.substack.com/@iwanttoeateverything"
+        },
+        "email": {
+            "label": "mia.gossain@gmail.com",
+            "link": "mailto:mia.gossain@gmail.com"
+        }
     },
     "pageMetadata": {
         "about": {

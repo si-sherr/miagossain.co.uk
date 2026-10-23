@@ -15,9 +15,8 @@ layout: main.njk
   <p>Mia can be contacted at the following links:</p>
 
   <ul class="about-socials">
-    <li><a href="mailto:mia.gossain@gmail.com">Email</a></li>
     {% for key, value in site.socials %}
-      <li><a href="{{ value }}">{{ key | title }}</a></li>
+      <li>{{ key | title}}: <a href="{{ value.link }}">{{ value.label }}</a></li>
     {% endfor %}
   </ul>
   {% img
