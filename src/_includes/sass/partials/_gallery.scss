@@ -16,7 +16,7 @@
     margin: 1.5rem auto 1rem auto;
     list-style: none;
 }
-    
+
 .gallery-item {
     margin: .5rem auto;
     width: 100%;
@@ -33,6 +33,7 @@
 
         .block-details {
             margin: 1rem 0 0;
+            font-style: italic;
 
             p {
                 margin-bottom: 0;
@@ -87,6 +88,7 @@
                 filter: brightness(99%);
                 transition: filter 0.5s ease;
             }
+
             img {
                 &:hover {
                     filter: brightness(110%);
@@ -95,6 +97,7 @@
                     cursor: pointer;
                 }
             }
+
             &:focus {
                 img {
                     border: 3px solid #07c;

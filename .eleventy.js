@@ -47,11 +47,6 @@ module.exports = (eleventyConfig) => {
     return `<img srcset="${srcSet}" src="${src}" alt="${alt}" sizes="${sizes}" />`;
   });
 
-  // Configure outgoing Pexels anchor elements in a template paried shortcode
-  eleventyConfig.addPairedShortcode("link", (href, cls = "image-link", rel = "noopener", target = "_blank", btnTxt = "Pexels") => {
-    return `<a class="${cls}" href="${href}" rel="${rel}" target="${target}">${btnTxt}</a>`;
-  });
-
   // Get the current year
   eleventyConfig.addShortcode("getYear", function () {
     const year = new Date().getFullYear();

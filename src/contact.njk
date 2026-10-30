@@ -1,0 +1,27 @@
+---
+title: Contact Mia Gossain
+meta_desc: Contact Mia Gossain
+eleventyNavigation:
+  key: Contact
+  order: 2
+heading: Contact
+permalink: "/contact/"
+layout: main.njk
+---
+
+<div class="about-me-content">
+  <h1>{{ heading }}</h1>
+  <p>Mia's work is available for hire. She is open to work ranging from small private dinner parties to larger commercial events. Get in touch to discuss how she can cook for you at your next event.</p>
+  <p>Mia can be contacted at the following links:</p>
+
+  <ul class="about-socials">
+    {% for key, value in site.socials %}
+      <li>{{ key | title}}: <a href="{{ value.link }}">{{ value.label }}</a></li>
+    {% endfor %}
+  </ul>
+  {% img
+      src="mia-working-1.jpg",
+      alt="Mia at work",
+      className="about-photo"
+  %}
+</div>

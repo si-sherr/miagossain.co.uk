@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 header .nav-main {
   margin: 1rem auto 0 auto;
   max-width: 1100px;
@@ -7,7 +8,7 @@ header .nav-main {
   padding: 0.9rem 1.5rem;
 }
 header .nav-main a:hover {
-  background: rgb(233, 233, 233);
+  background: #ebebdf;
   text-decoration: none;
 }
 header .nav-main .nav-list {
@@ -24,16 +25,14 @@ header .nav-main .nav-list li {
   margin: 0 1rem;
 }
 header .nav-main .nav-list a:hover {
-  background: rgb(233, 233, 233);
-  background: rgb(237, 237, 237);
+  background: #ebebdf;
   text-decoration: none;
 }
 header .nav-main .nav-list .link {
   color: #212121;
   padding: 0.8rem 0.75rem;
   margin: 0 0.4rem;
-  font-size: 16px;
-  font-size: clamp(1.0625rem, 4vw, 1.2rem);
+  font-size: 1.2rem;
   text-decoration: none;
   display: block;
 }
@@ -44,8 +43,7 @@ header .nav-main .home-button {
   text-decoration: none;
   color: #212121;
   padding-right: 0.5rem;
-  font-size: 24px;
-  font-size: clamp(1.3rem, 4vw, 1.5rem);
+  font-size: 1.5rem;
   font-weight: 500;
 }
 header .intro {
@@ -63,26 +61,31 @@ header .intro div:first-child {
 }
 header .intro .home-button {
   display: block;
-  font-size: 28px;
-  font-size: clamp(26px, 4vw, 28px);
+  font-size: 1.5rem;
   color: #222;
   margin-bottom: 14px;
 }
 header .intro .hire-me {
-  border: 1px solid #111;
   margin-top: 3px;
   padding: 0.5rem 1rem;
   text-decoration: none;
   height: fit-content;
   height: -moz-fit-content;
   border-radius: 3px;
-  background: #1e262b;
+  background: #b8cb00;
   color: #fff;
   font-weight: 400;
   white-space: nowrap;
 }
 header .intro .hire-me:hover {
-  background: #1a1f24;
+  border: none;
+  cursor: pointer;
+  background: #b0c400;
+}
+header .intro img {
+  object-fit: contain;
+  max-height: 7.5rem;
+  width: 100vw;
 }
 
 .main-gallery {
@@ -119,6 +122,7 @@ header .intro .hire-me:hover {
 }
 .gallery-item .image-block .block-details {
   margin: 1rem 0 0;
+  font-style: italic;
 }
 .gallery-item .image-block .block-details p {
   margin-bottom: 0;
@@ -191,9 +195,9 @@ header .intro .hire-me:hover {
   padding: 0;
 }
 .featured-img .showcase-img {
-  object-fit: cover; /* use 'cover' to ensure the image fills the content box, but it may crop parts of the original image */
-  max-width: 100%;
-  height: 90vh;
+  object-fit: contain;
+  /* use 'cover' to ensure the image fills the content box, but it may crop parts of the original image */
+  max-width: 85%;
   max-height: 600px;
   margin: 1rem auto 1rem auto;
 }
@@ -206,16 +210,15 @@ header .intro .hire-me:hover {
 }
 .featured-img .prev-next a {
   padding: 7px 10px;
-  border: 1px solid lightgray;
   border-radius: 3px;
   text-decoration: none;
   background: inherit;
-  font-size: 1em;
-  color: #333;
-  background: rgb(242, 242, 242);
+  font-size: 1rem;
+  color: #fff;
+  background: #b8cb00;
 }
 .featured-img .prev-next a:hover {
-  background: rgb(237, 237, 237);
+  background: #b0c400;
 }
 .featured-img .image-description .credit {
   text-decoration: underline;
@@ -250,6 +253,12 @@ header .intro .hire-me:hover {
   padding-right: 1.5rem;
 }
 
+.about-photo {
+  max-height: 50vh;
+  margin-bottom: 24px;
+  object-fit: contain;
+}
+
 .contact-form {
   display: flex;
   display: -webkit-flex;
@@ -259,12 +268,13 @@ header .intro .hire-me:hover {
 .contact-form label.form-label {
   margin-top: 0.5rem;
 }
-.contact-form input, .contact-form textarea {
+.contact-form input,
+.contact-form textarea {
   margin: 0.2rem 0;
   border: 1px solid lightgray;
   padding: 0.5rem;
   border-radius: 0.15rem;
-  font-size: 16px;
+  font-size: 1rem;
   -webkit-appearance: none;
 }
 .contact-form input {
@@ -276,11 +286,10 @@ header .intro .hire-me:hover {
 }
 .contact-form button {
   margin-bottom: 36px;
-  background: rgb(27, 110, 226);
-  background: rgb(26, 107, 221);
+  background: #b8cb00;
   padding: 11px 1.35rem;
   border-radius: 3px;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: "PT Serif", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   border: none;
   color: #fff;
   margin-top: 1.35rem;
@@ -290,7 +299,7 @@ header .intro .hire-me:hover {
 .contact-form button:hover {
   border: none;
   cursor: pointer;
-  background: rgb(23, 100, 209);
+  background: #b0c400;
 }
 
 footer {
@@ -348,7 +357,6 @@ footer a:hover {
   justify-content: space-evenly;
   align-items: center;
   font-size: 1rem;
-  font-size: clamp(1rem, 3vw, 1.0625rem);
 }
 .footer-info .footer-links .footer-link {
   margin: 0 0.6rem;
@@ -405,13 +413,17 @@ footer .social-links li {
   width: 1px;
 }
 
+html {
+  font-size: 18px;
+}
+
 body {
   margin: 0;
   padding: 0;
   min-height: 100vh;
-  background: #fcfcfc;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
-  font-size: 16px;
+  background: #f6f6ec;
+  font-family: "PT Serif", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 1rem;
   line-height: 1.6;
 }
 
@@ -424,15 +436,14 @@ img {
 
 p {
   font-size: 1rem;
-  font-size: clamp(1rem, 3vw, 1.0625rem);
   line-height: 1.5;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: "PT Serif", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
 
 a {
   color: #2540AD;
   text-decoration: none;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: "PT Serif", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
 a:hover, a:focus {
   text-decoration: underline;
@@ -442,7 +453,12 @@ a:hover, a:focus {
 main p {
   margin-bottom: 24px;
 }
-main h1, main h2, main h3, main h4, main h5, main h6 {
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
   margin-bottom: 24px;
 }
 main .gallery {
@@ -455,34 +471,25 @@ main .gallery-header {
   padding: 0 1.5rem;
   margin: 0 auto;
   margin-bottom: 2rem;
-  font-size: 30px;
+  font-size: 2rem;
 }
 
-.skip-link {
-  position: fixed;
-  top: 0;
-  left: 0;
-  transform: translateY(-10rem);
-  transition: transform 0.3s ease-in-out;
-  padding: 0.5rem;
-  background: rgb(255, 255, 255);
-  color: #222;
-  z-index: 999;
-}
-.skip-link:focus {
-  transform: translateY(0);
-}
-
-h1, h2, h3, h4, h5 {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "PT Serif", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   color: #212121;
 }
 
-h1, .h1 {
+h1,
+.h1 {
   font-size: clamp(2.75rem, 8vw, 3.25rem);
 }
 
-h2, .h2 {
+h2,
+.h2 {
   font-size: clamp(1.5rem, 5vw, 1.8rem);
 }
 
@@ -527,7 +534,6 @@ h2, .h2 {
 }
 .page-banner p {
   font-size: 1rem;
-  font-size: clamp(1.0625rem, 3vw, 1.2rem);
 }
 .page-banner h1 {
   margin-bottom: 0.75rem;
@@ -594,9 +600,6 @@ h2, .h2 {
   .gallery-item a .gallery-photo {
     height: 70vh;
     max-height: 400px;
-  }
-  .featured-img .showcase-img {
-    height: 65vh;
   }
 }
 @media screen and (max-width: 565px) {
